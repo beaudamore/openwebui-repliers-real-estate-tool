@@ -1,5 +1,10 @@
 # OpenWebUI Repliers Real Estate Tool
 
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![OpenWebUI](https://img.shields.io/badge/Open_WebUI-Tool-green)
+![Repliers API](https://img.shields.io/badge/Repliers-Real_Estate_API-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
 Real estate listing search tool for OpenWebUI powered by the Repliers API, providing comprehensive property search with detailed filters and formatted results.
 
 **Version:** 1.0.0  
